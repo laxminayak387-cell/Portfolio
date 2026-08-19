@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Laxmi Nayak - MSc Data Science student specializing in Python, SQL, Machine Learning, Deep Learning, and Generative AI. Building AI-driven solutions with LangChain, LangGraph, and RAG." />
+  <meta name="keywords"
+    content="Laxmi Nayak, Data Science, Machine Learning, Deep Learning, Generative AI, Python, SQL, LangChain, LangGraph, RAG, CNN, TensorFlow, Portfolio" />
+  <meta name="author" content="Laxmi Nayak" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0e17" id="metaTheme" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Laxmi Nayak | Data Science & AI Portfolio" />
+  <meta property="og:description"
+    content="MSc Data Science student skilled in Python, SQL, Machine Learning, Deep Learning, and Generative AI. Building AI-driven solutions to solve real-world problems." />
+  <meta property="og:url" content="" />
+  <meta property="og:site_name" content="Laxmi Nayak Portfolio" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Laxmi Nayak | Data Science & AI Portfolio" />
+  <meta name="twitter:description"
+    content="MSc Data Science student skilled in Python, SQL, Machine Learning, Deep Learning, and Generative AI." />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e17'/%3E%3Ctext x='50' y='68' font-family='Space Grotesk,sans-serif' font-size='52' font-weight='700' text-anchor='middle' fill='%234dd4ac'%3EL%3C/text%3E%3C/svg%3E" />
+
+  <title>Laxmi Nayak | Data Science &amp; AI Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Prevent theme flash: set theme before CSS paints -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved) document.documentElement.setAttribute("data-theme", saved);
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-bracket">&lt;</span>Laxmi<span class="nav__logo-accent">.dev</span><span
+          class="nav__logo-bracket">/&gt;</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#experience" class="nav__link">Experience</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#education" class="nav__link">Education</a>
+        <a href="#contact" class="nav__link nav__link--cta">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle theme">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__bg-glow"></div>
+    <div class="container hero__container">
+      <div class="hero__content reveal">
+        <p class="hero__greeting">Hello, I'm</p>
+        <h1 class="hero__name">Laxmi Nayak</h1>
+        <h2 class="hero__title">
+          <span class="hero__title-static">Data Science &amp; </span>
+          <span class="hero__title-rotator" id="rotator">AI Engineer</span>
+        </h2>
+        <p class="hero__summary">
+          Detail-oriented MSc Data Science student skilled in Python, SQL, Machine Learning,
+          Deep Learning, and Generative AI. Passionate about applying data science, AI, and
+          automation to solve real-world problems.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+          <a href="Laxmi-Nayak-Resume.pdf" download class="btn btn--resume" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download Resume
+          </a>
+        </div>
+        <div class="hero__socials">
+          <a href="mailto:laxmi.nyk01@gmail.com" class="hero__social" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </a>
+          <a href="tel:+919917986264" class="hero__social" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </a>
+          <a href="https://github.com/laxminayak387-cell" target="_blank" rel="noopener" class="hero__social"
+            aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.61 8.21 11.17.6.11.82-.25.82-.56 0-.28-.01-1.02-.02-2-3.34.71-4.04-1.59-4.04-1.59-.55-1.37-1.34-1.74-1.34-1.74-1.09-.73.08-.72.08-.72 1.21.08 1.85 1.22 1.85 1.22 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.31-5.47-5.84 0-1.29.47-2.34 1.23-3.17-.12-.3-.53-1.51.12-3.15 0 0 1-.32 3.3 1.21a11.6 11.6 0 0 1 6 0c2.28-1.53 3.29-1.21 3.29-1.21.65 1.64.24 2.85.12 3.15.77.83 1.23 1.88 1.23 3.17 0 4.54-2.81 5.53-5.49 5.83.43.36.81 1.08.81 2.18 0 1.58-.01 2.85-.01 3.24 0 .31.21.68.83.56A12.02 12.02 0 0 0 24 12.29C24 5.78 18.63.5 12 .5z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/laxmi-nayak-975260399/" target="_blank" rel="noopener"
+            class="hero__social" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__visual reveal" data-delay="200">
+        <div class="hero__card hero__card--main">
+          <div class="hero__card-header">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+          </div>
+          <pre class="hero__code"><code><span class="c-key">const</span> <span class="c-fn">laxmi</span> = {
+  <span class="c-prop">role</span>: <span class="c-str">"Data Scientist"</span>,
+  <span class="c-prop">location</span>: <span class="c-str">"Greater Noida, IN"</span>,
+  <span class="c-prop">education</span>: <span class="c-str">"MSc Data Science"</span>,
+  <span class="c-prop">focus</span>: [<span class="c-str">"ML"</span>, <span class="c-str">"Deep Learning"</span>, <span class="c-str">"GenAI"</span>],
+  <span class="c-prop">currently</span>: <span class="c-str">"Multi-Agent AI Systems"</span>,
+  <span class="c-fn">solve</span>(problem) {
+    <span class="c-key">return</span> <span class="c-str">"data-driven solutions"</span>;
+  }
+};</code></pre>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <span class="hero__scroll-mouse"><span></span></span>
+      <span class="hero__scroll-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">01</span>
+        <h2 class="section__title">About Me</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p>
+            I'm a detail-oriented <strong>MSc Data Science student</strong> with a strong foundation in
+            Python, SQL, Machine Learning, Deep Learning, and Generative AI. I've developed end-to-end
+            projects including Financial Fraud Detection, Facial Emotion Recognition, and an
+            Autonomous Multi-Agent Data Intelligence System.
+          </p>
+          <p>
+            I'm passionate about applying data science, AI, and automation to solve real-world problems.
+            As a quick learner with strong analytical and problem-solving skills, I work well both
+            independently and collaboratively, and I bring good presentation skills with a practical
+            approach to learning.
+          </p>
+          <p>
+            Currently seeking an entry-level role to apply my analytical and technical skills to
+            real-world data science projects.
+          </p>
+        </div>
+        <div class="about__stats reveal" data-delay="150">
+          <div class="about__stat">
+            <span class="about__stat-num" data-count="3">0</span>
+            <span class="about__stat-label">Major Projects</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num" data-count="15">0</span>
+            <span class="about__stat-label">Technologies</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num" data-count="2">0</span>
+            <span class="about__stat-label">Degrees</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num" data-count="1">0</span>
+            <span class="about__stat-label">Internship</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Skills &amp; Expertise</h2>
+      </div>
+      <div class="skills__grid">
+        <div class="skill-card reveal">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+          </div>
+          <h3>Programming &amp; Scripting</h3>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="80">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 3v18h18" />
+              <path d="M7 14l4-4 4 4 5-5" />
+            </svg>
+          </div>
+          <h3>Data Science &amp; ML</h3>
+          <div class="skill-tags">
+            <span class="tag">EDA</span>
+            <span class="tag">Statistical Analysis</span>
+            <span class="tag">Data Visualization</span>
+            <span class="tag">Feature Engineering</span>
+            <span class="tag">Regression</span>
+            <span class="tag">Classification</span>
+            <span class="tag">Clustering</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Deep Learning</span>
+            <span class="tag">CNN</span>
+            <span class="tag">Basic NLP</span>
+            <span class="tag">LLMs</span>
+            <span class="tag">Agents</span>
+            <span class="tag">Agentic AI</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="160">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg>
+          </div>
+          <h3>Data Analytics Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">Keras</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+            <span class="tag">Plotly</span>
+            <span class="tag">Tableau</span>
+            <span class="tag">Power BI</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" data-delay="240">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+            </svg>
+          </div>
+          <h3>Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Time Management</span>
+            <span class="tag">Quick Learner</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Presentation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">03</span>
+        <h2 class="section__title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Data Science / GenAI Intern</h3>
+                <p class="timeline__company">Valmon Technology Private Limited — Greater Noida, India</p>
+              </div>
+              <span class="timeline__date">Dec 2025 — Current</span>
+            </div>
+            <ul class="timeline__list">
+              <li>Working on Multi-Agent Autonomous Systems using Retrieval-Augmented Generation (RAG).</li>
+              <li>Developed AI agents using LangChain and LangGraph for intelligent task automation and multi-step
+                reasoning workflows.</li>
+              <li>Implemented RAG pipelines integrating Large Language Models with external knowledge sources such as
+                CSV and PDF documents.</li>
+              <li>Built a complaint compliance agent to automatically check whether customer complaints meet RBI SLA
+                compliance rules using AI-driven reasoning.</li>
+              <li>Designed a tool-based agent architecture enabling dynamic tool selection for tasks like schema
+                extraction, query generation, and result execution.</li>
+              <li>Implemented multi-agent workflows where specialized agents collaborate to process complex analytical
+                tasks.</li>
+              <li>Developed data retrieval pipelines to extract and process structured data from datasets for automated
+                analytics.</li>
+              <li>Integrated LLM-based query generation for transforming natural language questions into executable
+                analytical queries.</li>
+              <li>Optimized prompt engineering strategies to improve accuracy, reasoning ability, and response
+                consistency of AI agents.</li>
+              <li>Implemented state management and agent communication workflows using LangGraph for structured
+                decision-making pipelines.</li>
+              <li>Conducted testing and debugging of agent workflows to ensure reliability and correct execution of
+                analytical tasks.</li>
+              <li>Documented system architecture, agent pipelines, and workflow logic to improve maintainability and
+                knowledge sharing.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">04</span>
+        <h2 class="section__title">Projects</h2>
+      </div>
+      <div class="projects__filters reveal">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="dl">Deep Learning</button>
+        <button class="filter-btn" data-filter="genai">Generative AI</button>
+      </div>
+      <div class="projects__grid">
+        <!-- Project 1 -->
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-card__top">
+            <span class="project-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </span>
+            <span class="project-card__type">Machine Learning</span>
+          </div>
+          <h3 class="project-card__title">Financial Transaction Fraud Detection</h3>
+          <p class="project-card__desc">
+            Built a machine learning model to detect fraudulent financial transactions using
+            data cleaning, feature engineering, and sampling techniques. Applied a Random Forest
+            Classifier and used statistical analysis and hypothesis testing for data insights.
+            Evaluated the model using accuracy, precision, recall, and confusion matrix.
+          </p>
+          <div class="project-card__tech">
+            <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Machine
+              Learning</span><span>Statistics</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" data-category="dl" data-delay="120">
+          <div class="project-card__top">
+            <span class="project-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+              </svg>
+            </span>
+            <span class="project-card__type">Deep Learning</span>
+          </div>
+          <h3 class="project-card__title">EmoVision — Facial Emotion Recognition</h3>
+          <p class="project-card__desc">
+            Developed a facial emotion recognition system using Convolutional Neural Networks (CNN)
+            to classify human emotions from images. Implemented multiple models including Sequential
+            CNN, VGG, ResNet, and MobileNet. Integrated YOLO for face detection and built a Streamlit
+            web app for real-time emotion prediction.
+          </p>
+          <div class="project-card__tech">
+            <span>Python</span><span>TensorFlow</span><span>Keras</span><span>CNN</span><span>YOLO</span><span>Streamlit</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" data-category="genai" data-delay="240">
+          <div class="project-card__top">
+            <span class="project-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="12" cy="12" r="6" />
+                <circle cx="12" cy="12" r="2" />
+              </svg>
+            </span>
+            <span class="project-card__type">Generative AI</span>
+          </div>
+          <h3 class="project-card__title">Autonomous Multi-Agent Data Intelligence System</h3>
+          <p class="project-card__desc">
+            Developed a multi-agent AI system that can analyze CSV and PDF data and answer user queries.
+            Implemented RAG to connect LLMs with external data sources. Designed Analyst, Executor, and
+            Orchestrator Agents for task automation. Implemented natural language to SQL query generation
+            using LLM and built tool-based agent workflows with LangChain and LangGraph.
+          </p>
+          <div class="project-card__tech">
+            <span>Python</span><span>LangChain</span><span>LangGraph</span><span>Generative
+              AI</span><span>RAG</span><span>LLM</span><span>SQL</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">05</span>
+        <h2 class="section__title">Education</h2>
+      </div>
+      <div class="education__grid">
+        <div class="edu-card reveal">
+          <div class="edu-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="edu-card__body">
+            <h3>Master of Science — Data Science</h3>
+            <p class="edu-card__school">Amity University, Noida</p>
+            <span class="edu-card__date">Completed Jun 2024</span>
+          </div>
+        </div>
+        <div class="edu-card reveal" data-delay="120">
+          <div class="edu-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="edu-card__body">
+            <h3>Bachelor of Science — Statistics &amp; Mathematics</h3>
+            <p class="edu-card__school">Maa Shakumbhari University, Saharanpur</p>
+            <span class="edu-card__date">Completed Jun 2021</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="languages reveal" data-delay="200">
+        <h3 class="languages__title">Languages</h3>
+        <div class="languages__items">
+          <div class="lang">
+            <span class="lang__name">Hindi</span>
+            <span class="lang__level">Native</span>
+            <div class="lang__bar"><span style="width:100%"></span></div>
+          </div>
+          <div class="lang">
+            <span class="lang__name">English</span>
+            <span class="lang__level">B1 — Intermediate</span>
+            <div class="lang__bar"><span style="width:65%"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--contact" id="contact">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">06</span>
+        <h2 class="section__title">Get In Touch</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <p class="contact__lead">
+            I'm currently seeking an entry-level data science role. Whether you have a question,
+            a project idea, or just want to connect — my inbox is always open.
+          </p>
+          <ul class="contact__list">
+            <li>
+              <a href="mailto:laxmi.nyk01@gmail.com">
+                <span class="contact__ic">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </span>
+                <span>
+                  <small>Email</small>
+                  laxmi.nyk01@gmail.com
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+919917986264">
+                <span class="contact__ic">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <span>
+                  <small>Phone</small>
+                  +91 99179 86264
+                </span>
+              </a>
+            </li>
+            <li>
+              <span class="contact__ic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <span>
+                <small>Location</small>
+                Greater Noida, India
+              </span>
+            </li>
+          </ul>
+        </div>
+        <form class="contact__form reveal" data-delay="150" id="contactForm">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-row">
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-row">
+            <input type="text" name="subject" placeholder="Subject" />
+          </div>
+          <div class="form-row">
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form__status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <p>&copy; <span id="year"></span> Laxmi Nayak. All rights reserved.</p>
+      <p class="footer__built">Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
